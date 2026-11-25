@@ -80,3 +80,7 @@ function surface6lodpi {
 function killwine {
     kill -9 $(ps -ef | grep -E -i '(wine|processid|\.exe)' | awk '{print $2}')
 }
+
+hfgguf() { hf download "$1" "$2" --local-dir "/media/data/models/gguf/${1%%/*}" && rm -rf "/media/data/models/gguf/${1%%/*}/.cache"; }
+
+function oink { yt-dlp "$1" }
