@@ -266,7 +266,7 @@ fi
 [[ -f "$_oc_comp" ]] && source "$_oc_comp"
 
 # Android SDK
-export ANDROID_HOME="$HOME/development/Android/Sdk"
+export ANDROID_HOME="$HOME/Software/Android/Sdk"
 export PATH="$PATH:$ANDROID_HOME/platform-tools"
 
 # FVM (Flutter Version Management) — relocated from the default ~/fvm

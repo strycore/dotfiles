@@ -169,7 +169,6 @@ function vim-plug-clean () {
   vim -c "execute \"PlugClean!\" | q | q"
 }
 . "$HOME/.cargo/env"
-export PATH="$PATH:${HOME}/development/flutter/bin"
 
 . "$HOME/.local/bin/env"
 
